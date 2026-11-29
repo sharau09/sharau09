@@ -46,7 +46,7 @@ My work explores predictive modelling, graph machine learning, computer vision, 
 
 **Currently**
 
-- 🎓 MCA — Data Science, Vishwakarma University
+- 🎓 MCA — Computer Science, Vishwakarma University
 - 🎓 BCA — Computer Science, MIT World Peace University
 - 💼 Completed a six-month virtual ML internship at Cognifyz Technologies
 - 🌱 Exploring production-oriented AI engineering, RAG, and automation
