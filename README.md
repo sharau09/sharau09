@@ -1,13 +1,4 @@
-<div align="center">
 
-<img src="assets/profile-hero.svg" width="100%" alt="Sharau Jagtap — Aspiring AI and ML Engineer">
-
-<table>
-<tr>
-<td width="34%" align="center" valign="middle">
-  <img src="assets/sharau-profile-photo.webp" width="250" alt="Portrait of Sharau Jagtap">
-</td>
-<td width="66%" valign="middle">
 
 <h2>Hi, I'm Sharau.</h2>
 
