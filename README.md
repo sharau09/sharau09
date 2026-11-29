@@ -1,12 +1,21 @@
+<div align="center">
 
+<img src="assets/profile-hero.svg" width="100%" alt="Sharau Jagtap — Aspiring AI and ML Engineer">
 
-<h2>Hi, I'm Sharau.</h2>
+<table>
+<tr>
+<td width="58%" valign="middle">
+
+<h1>Hi, I'm Sharau.</h1>
 
 <p><strong>Aspiring AI / ML Engineer</strong><br>
 MCA Data Science · Python · Machine Learning · Generative AI</p>
 
 <p>Building practical AI applications with curiosity, creativity, and thoughtful engineering.</p>
 
+</td>
+<td width="42%" align="center" valign="middle">
+  <img src="assets/sharau-profile-photo.jpg" width="240" alt="Sharau Jagtap working at her desk">
 </td>
 </tr>
 </table>
