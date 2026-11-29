@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="title">
+<title id="title">Technical toolkit map</title><rect width="1200" height="230" rx="22" fill="#F7F3ED" stroke="#E0D8CF"/>
+<g font-family="Arial,sans-serif"><text x="48" y="48" fill="#667C69" font-size="12" font-weight="700" letter-spacing="3">TOOLKIT / LEARNING IN PRACTICE</text>
+<g transform="translate(48 75)">
+<rect width="245" height="112" rx="15" fill="#E7EEE3"/><text x="18" y="29" fill="#56705B" font-size="13" font-weight="700">01 · DATA</text><text x="18" y="58" fill="#34433A" font-size="17" font-weight="700">Python · SQL</text><text x="18" y="84" fill="#68756A" font-size="13">Pandas · NumPy · MySQL</text>
+<rect x="265" width="270" height="112" rx="15" fill="#F0E4E0"/><text x="283" y="29" fill="#A1736D" font-size="13" font-weight="700">02 · MACHINE LEARNING</text><text x="283" y="58" fill="#493936" font-size="17" font-weight="700">Scikit-learn · PyTorch</text><text x="283" y="84" fill="#806C67" font-size="13">XGBoost · CNN · Graph ML</text>
+<rect x="555" width="270" height="112" rx="15" fill="#E9E5F0"/><text x="573" y="29" fill="#83739B" font-size="13" font-weight="700">03 · GENAI</text><text x="573" y="58" fill="#443B51" font-size="17" font-weight="700">LLMs · RAG · LangChain</text><text x="573" y="84" fill="#756C82" font-size="13">Ollama · Prompt design</text>
+<rect x="845" width="260" height="112" rx="15" fill="#E3ECEB"/><text x="863" y="29" fill="#5C8380" font-size="13" font-weight="700">04 · APPLICATIONS</text><text x="863" y="58" fill="#354D4B" font-size="17" font-weight="700">FastAPI · Streamlit</text><text x="863" y="84" fill="#617775" font-size="13">React · Docker · AWS · n8n</text>
+</g></g></svg>
