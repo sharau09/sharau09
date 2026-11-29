@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="title">
+<title id="title">How I like to build AI systems</title><rect width="1200" height="190" rx="22" fill="#F3EBE5"/>
+<text x="48" y="43" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#A2736F">MY BUILDING RHYTHM</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g transform="translate(48 70)"><rect width="245" height="82" rx="14" fill="#E3EBDF"/><text x="122" y="33" fill="#506B56" font-size="14" font-weight="700">01 · UNDERSTAND</text><text x="122" y="57" fill="#657365" font-size="13">Define the real problem</text></g>
+<g transform="translate(337 70)"><rect width="245" height="82" rx="14" fill="#E9E4F0"/><text x="122" y="33" fill="#76658B" font-size="14" font-weight="700">02 · EXPERIMENT</text><text x="122" y="57" fill="#777080" font-size="13">Explore data &amp; test ideas</text></g>
+<g transform="translate(626 70)"><rect width="245" height="82" rx="14" fill="#F0E0DC"/><text x="122" y="33" fill="#A06E68" font-size="14" font-weight="700">03 · ENGINEER</text><text x="122" y="57" fill="#806C67" font-size="13">Build models &amp; interfaces</text></g>
+<g transform="translate(915 70)"><rect width="237" height="82" rx="14" fill="#E4EBE9"/><text x="118" y="33" fill="#567B77" font-size="14" font-weight="700">04 · IMPROVE</text><text x="118" y="57" fill="#637B78" font-size="13">Evaluate, document, iterate</text></g>
+</g>
+<g stroke="#B49A8F" stroke-width="2" fill="none"><path d="M296 111h35m-8-7 8 7-8 7M585 111h35m-8-7 8 7-8 7M874 111h35m-8-7 8 7-8 7"/></g>
+</svg>
