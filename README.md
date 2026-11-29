@@ -2,6 +2,24 @@
 
 <img src="assets/profile-hero.svg" width="100%" alt="Sharau Jagtap — Aspiring AI and ML Engineer">
 
+<table>
+<tr>
+<td width="34%" align="center" valign="middle">
+  <img src="assets/sharau-profile-photo.webp" width="250" alt="Portrait of Sharau Jagtap">
+</td>
+<td width="66%" valign="middle">
+
+<h2>Hi, I'm Sharau.</h2>
+
+<p><strong>Aspiring AI / ML Engineer</strong><br>
+MCA Data Science · Python · Machine Learning · Generative AI</p>
+
+<p>Building practical AI applications with curiosity, creativity, and thoughtful engineering.</p>
+
+</td>
+</tr>
+</table>
+
 <p>
   <a href="https://www.linkedin.com/in/sharau-jagtap-2b1080248"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-AF7771?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/sharau09"><img src="https://img.shields.io/badge/GitHub-sharau09-526B5B?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
