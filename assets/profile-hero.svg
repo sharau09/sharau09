@@ -17,9 +17,17 @@
  <circle cx="1010" cy="188" r="150" stroke-opacity=".24"/>
 </g>
 <g fill="#0B132A" stroke="#67E8F9" stroke-width="2.5">
- <circle cx="840" cy="78" r="8"/><circle cx="972" cy="132" r="10"/><circle cx="1090" cy="62" r="8"/>
- <circle cx="1190" cy="144" r="10"/><circle cx="1138" cy="285" r="9"/><circle cx="1000" cy="315" r="8"/><circle cx="872" cy="246" r="9"/>
+ <circle cx="840" cy="78" r="8"><animate attributeName="r" values="8;11;8" dur="3.2s" repeatCount="indefinite"/></circle>
+ <circle cx="972" cy="132" r="10"><animate attributeName="r" values="10;13;10" dur="3.8s" begin=".5s" repeatCount="indefinite"/></circle>
+ <circle cx="1090" cy="62" r="8"><animate attributeName="r" values="8;11;8" dur="3.4s" begin="1s" repeatCount="indefinite"/></circle>
+ <circle cx="1190" cy="144" r="10"><animate attributeName="r" values="10;13;10" dur="3.6s" begin=".8s" repeatCount="indefinite"/></circle>
+ <circle cx="1138" cy="285" r="9"><animate attributeName="r" values="9;12;9" dur="3.1s" begin="1.4s" repeatCount="indefinite"/></circle>
+ <circle cx="1000" cy="315" r="8"><animate attributeName="r" values="8;11;8" dur="3.7s" begin=".3s" repeatCount="indefinite"/></circle>
+ <circle cx="872" cy="246" r="9"><animate attributeName="r" values="9;12;9" dur="3.3s" begin="1.7s" repeatCount="indefinite"/></circle>
 </g>
+<path d="M840 78L972 132L1090 62L1190 144L1138 285" fill="none" stroke="#67E8F9" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="5 18" opacity=".95">
+ <animate attributeName="stroke-dashoffset" values="0;-92" dur="5s" repeatCount="indefinite"/>
+</path>
 <g font-family="Arial,sans-serif">
  <rect x="72" y="52" width="228" height="30" rx="15" fill="#10294A" stroke="#1D789C"/>
  <circle cx="88" cy="67" r="4" fill="#22D3EE"/><text x="102" y="71" fill="#9BE8FA" font-size="11" font-weight="700" letter-spacing="2">SHARAU / AI SYSTEMS LAB</text>
