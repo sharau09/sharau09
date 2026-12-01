@@ -163,19 +163,7 @@ I aim to make projects understandable and reproducible: define the problem, insp
 
 ---
 
-<h2 align="center">06 / GITHUB ACTIVITY</h2>
-
-<div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sharau09&show_icons=true&hide_border=true&bg_color=0B1228&title_color=67E8F9&icon_color=A78BFA&text_color=C7D5EA&hide=contribs" alt="GitHub profile statistics">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sharau09&layout=compact&langs_count=7&hide_border=true&bg_color=0B1228&title_color=67E8F9&text_color=C7D5EA" alt="Most used programming languages">
-<br>
-<img width="96%" src="https://github-readme-streak-stats.herokuapp.com?user=sharau09&theme=tokyonight&hide_border=true&background=0B1228&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9" alt="GitHub contribution streak">
-<img width="100%" src="https://ghchart.rshah.org/67E8F9/sharau09" alt="Contribution activity graph">
-</div>
-
----
-
-<h2 align="center">07 / LET'S CONNECT</h2>
+<h2 align="center">06 / LET'S CONNECT</h2>
 
 <div align="center">
 <a href="https://www.linkedin.com/in/sharau-jagtap-2b1080248"><img src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
