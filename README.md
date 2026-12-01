@@ -102,7 +102,7 @@ Explores transaction graphs, fraud-ring patterns, graph metrics, ML/GNN workflow
 
 **Autonomous AI operations**
 
-An AIOps platform concept for anomaly detection, incident analysis, log intelligence, RAG retrieval, and an AI incident copilot.
+An early AIOps project exploring anomaly detection, incident analysis, log intelligence, RAG retrieval, and an AI incident copilot. The repository still needs its runnable application consolidated at the root.
 
 `Python` `RAG` `Ollama` `FastAPI`
 
@@ -113,7 +113,7 @@ An AIOps platform concept for anomaly detection, incident analysis, log intellig
 
 **Computer vision for road inspection**
 
-YOLO-based road-image analysis with pothole detection, severity assessment, repair priority, and location-aware reporting.
+A YOLO-based road-image detection prototype with a Flask interface; severity and location reporting need further validation.
 
 `YOLO` `PyTorch` `OpenCV` `Flask`
 
@@ -126,7 +126,7 @@ YOLO-based road-image analysis with pothole detection, severity assessment, repa
 
 **Business analytics & decision support**
 
-An interactive business intelligence platform for KPI monitoring, sales trends, forecasting, and AI-assisted insights.
+A business intelligence project for KPI monitoring, sales trends, forecasting, and AI-assisted insights.
 
 `Python` `Streamlit` `Plotly` `Gemini AI`
 
