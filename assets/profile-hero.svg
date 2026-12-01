@@ -1,46 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="390" viewBox="0 0 1280 390" role="img" aria-labelledby="title desc">
-<title id="title">Sharau Jagtap | AI Systems Lab</title>
-<desc id="desc">Midnight navy and electric cyan neural network header for an AI and machine learning engineer profile.</desc>
+<title id="title">Sharau Jagtap — AI and Machine Learning Engineering</title>
+<desc id="desc">Premium midnight-blue and ice-blue animated neural systems banner.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070B1D"/><stop offset=".52" stop-color="#101A3D"/><stop offset="1" stop-color="#172B58"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#0EA5E9" stop-opacity=".42"/><stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/></radialGradient>
- <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#4F7CB8" stroke-opacity=".18"/></pattern>
- <filter id="soft"><feGaussianBlur stdDeviation="13"/></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071426"/><stop offset=".55" stop-color="#102B4A"/><stop offset="1" stop-color="#1B4264"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#67DDF5" stop-opacity=".34"/><stop offset="1" stop-color="#67DDF5" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8CCFE5" stroke-opacity=".11"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
 </defs>
-<rect width="1280" height="390" rx="22" fill="url(#bg)"/><rect width="1280" height="390" rx="22" fill="url(#grid)"/>
-<circle cx="1020" cy="185" r="220" fill="url(#glow)" filter="url(#soft)"/>
-<g fill="none" stroke="#42C7F5" stroke-opacity=".48" stroke-width="1.6">
- <path d="M840 78L972 132L1090 62L1190 144L1138 285L1000 315L872 246L840 78Z"/>
- <path d="M840 78L1000 315M972 132L1138 285M1090 62L1000 315M972 132L1190 144M872 246L1138 285"/>
- <path d="M840 78L1090 62M872 246L1000 315"/>
- <circle cx="1010" cy="188" r="108" stroke-dasharray="3 9" stroke-opacity=".44"/>
- <circle cx="1010" cy="188" r="150" stroke-opacity=".24"/>
+<rect width="1280" height="390" rx="24" fill="url(#bg)"/><rect width="1280" height="390" rx="24" fill="url(#grid)"/>
+<circle cx="1035" cy="190" r="230" fill="url(#glow)" filter="url(#blur)"/>
+<g fill="none" stroke="#78DFF4" stroke-opacity=".52" stroke-width="1.5">
+ <path d="M820 82L960 135L1085 62L1200 146L1145 285L1005 322L865 250Z"/>
+ <path d="M820 82L1005 322M960 135L1145 285M1085 62L1005 322M960 135L1200 146M865 250L1145 285"/>
+ <circle cx="1015" cy="190" r="112" stroke-dasharray="3 10"/><circle cx="1015" cy="190" r="155" stroke-opacity=".22"/>
 </g>
-<g fill="#0B132A" stroke="#67E8F9" stroke-width="2.5">
- <circle cx="840" cy="78" r="8"><animate attributeName="r" values="8;11;8" dur="3.2s" repeatCount="indefinite"/></circle>
- <circle cx="972" cy="132" r="10"><animate attributeName="r" values="10;13;10" dur="3.8s" begin=".5s" repeatCount="indefinite"/></circle>
- <circle cx="1090" cy="62" r="8"><animate attributeName="r" values="8;11;8" dur="3.4s" begin="1s" repeatCount="indefinite"/></circle>
- <circle cx="1190" cy="144" r="10"><animate attributeName="r" values="10;13;10" dur="3.6s" begin=".8s" repeatCount="indefinite"/></circle>
- <circle cx="1138" cy="285" r="9"><animate attributeName="r" values="9;12;9" dur="3.1s" begin="1.4s" repeatCount="indefinite"/></circle>
- <circle cx="1000" cy="315" r="8"><animate attributeName="r" values="8;11;8" dur="3.7s" begin=".3s" repeatCount="indefinite"/></circle>
- <circle cx="872" cy="246" r="9"><animate attributeName="r" values="9;12;9" dur="3.3s" begin="1.7s" repeatCount="indefinite"/></circle>
+<g fill="#0A1B31" stroke="#A4EEFA" stroke-width="2.5">
+ <circle cx="820" cy="82" r="8"><animate attributeName="r" values="8;12;8" dur="3.4s" repeatCount="indefinite"/></circle>
+ <circle cx="960" cy="135" r="10"><animate attributeName="r" values="10;13;10" dur="3.8s" begin=".4s" repeatCount="indefinite"/></circle>
+ <circle cx="1085" cy="62" r="8"><animate attributeName="r" values="8;11;8" dur="3.2s" begin=".9s" repeatCount="indefinite"/></circle>
+ <circle cx="1200" cy="146" r="10"><animate attributeName="r" values="10;13;10" dur="3.6s" begin=".7s" repeatCount="indefinite"/></circle>
+ <circle cx="1145" cy="285" r="9"><animate attributeName="r" values="9;12;9" dur="3.3s" begin="1.2s" repeatCount="indefinite"/></circle>
+ <circle cx="1005" cy="322" r="8"><animate attributeName="r" values="8;11;8" dur="3.7s" begin=".2s" repeatCount="indefinite"/></circle>
+ <circle cx="865" cy="250" r="9"><animate attributeName="r" values="9;12;9" dur="3.5s" begin="1.5s" repeatCount="indefinite"/></circle>
 </g>
-<path d="M840 78L972 132L1090 62L1190 144L1138 285" fill="none" stroke="#67E8F9" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="5 18" opacity=".95">
- <animate attributeName="stroke-dashoffset" values="0;-92" dur="5s" repeatCount="indefinite"/>
-</path>
+<path d="M820 82L960 135L1085 62L1200 146L1145 285" fill="none" stroke="#C0F5FF" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 18"><animate attributeName="stroke-dashoffset" values="0;-92" dur="5s" repeatCount="indefinite"/></path>
 <g font-family="Arial,sans-serif">
- <rect x="72" y="52" width="228" height="30" rx="15" fill="#10294A" stroke="#1D789C"/>
- <circle cx="88" cy="67" r="4" fill="#22D3EE"/><text x="102" y="71" fill="#9BE8FA" font-size="11" font-weight="700" letter-spacing="2">SHARAU / AI SYSTEMS LAB</text>
- <text x="72" y="166" fill="#F3F8FF" font-family="Georgia,serif" font-size="70" font-weight="700" letter-spacing="-2">Sharau Jagtap</text>
- <text x="76" y="211" fill="#67E8F9" font-size="23" font-weight="700" letter-spacing=".5">AI / ML ENGINEER · DATA SCIENCE</text>
- <text x="76" y="248" fill="#C4D6EF" font-size="16">From data and models to intelligent, usable systems.</text>
- <path d="M76 272H658" stroke="#36577E" stroke-width="1.4"/>
- <text x="76" y="301" fill="#8EABC9" font-size="12" font-weight="700" letter-spacing="2">PREDICTIVE AI  /  GRAPH ML  /  GENAI  /  AIOPS</text>
+ <rect x="70" y="48" width="242" height="31" rx="15" fill="#123654" stroke="#4A9BB9"/><circle cx="88" cy="63" r="4" fill="#9BEAF8"/>
+ <text x="103" y="67" fill="#B7F0FA" font-size="11" font-weight="700" letter-spacing="2">SHARAU / AI SYSTEMS LAB</text>
+ <text x="70" y="164" fill="#F4FAFF" font-family="Georgia,serif" font-size="70" font-weight="700" letter-spacing="-2">Sharau Jagtap</text>
+ <text x="74" y="211" fill="#9BEAF8" font-size="22" font-weight="700" letter-spacing=".6">AI / ML ENGINEERING · DATA SCIENCE</text>
+ <text x="74" y="248" fill="#D0E2EF" font-size="16">Building practical intelligence from data, models and code.</text>
+ <path d="M74 272H650" stroke="#547B98" stroke-width="1.3"/>
+ <text x="74" y="301" fill="#A8C7D9" font-size="12" font-weight="700" letter-spacing="2">MACHINE LEARNING / GRAPH AI / GENAI / AIOPS</text>
  <g font-size="10" font-weight="700">
-  <rect x="76" y="322" width="116" height="26" rx="13" fill="#10294A" stroke="#27769A"/><text x="134" y="339" fill="#8CE8F7" text-anchor="middle">PYTHON · ML</text>
-  <rect x="202" y="322" width="136" height="26" rx="13" fill="#211D4B" stroke="#7460C7"/><text x="270" y="339" fill="#C7B8FF" text-anchor="middle">GENERATIVE AI</text>
-  <rect x="348" y="322" width="143" height="26" rx="13" fill="#102F3D" stroke="#2A8993"/><text x="419" y="339" fill="#9BEAF0" text-anchor="middle">SYSTEMS THINKING</text>
+  <rect x="74" y="322" width="116" height="26" rx="13" fill="#123654" stroke="#4A9BB9"/><text x="132" y="339" fill="#B7F0FA" text-anchor="middle">PYTHON · ML</text>
+  <rect x="200" y="322" width="136" height="26" rx="13" fill="#1B3154" stroke="#8298D2"/><text x="268" y="339" fill="#D2DCFF" text-anchor="middle">GENERATIVE AI</text>
+  <rect x="346" y="322" width="143" height="26" rx="13" fill="#123C4A" stroke="#55A6B2"/><text x="417" y="339" fill="#B6F1F2" text-anchor="middle">AI SYSTEMS</text>
  </g>
 </g>
-<g fill="#A6C5E8" opacity=".55"><circle cx="770" cy="45" r="2"/><circle cx="1220" cy="330" r="2"/><circle cx="770" cy="330" r="1.6"/><circle cx="1160" cy="48" r="1.5"/></g>
+<g fill="#C3E9F4" opacity=".55"><circle cx="760" cy="45" r="2"/><circle cx="1224" cy="330" r="2"/><circle cx="770" cy="330" r="1.6"/><circle cx="1160" cy="48" r="1.5"/></g>
 </svg>
