@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="188" viewBox="0 0 1200 188" role="img" aria-labelledby="title">
-<title id="title">How I engineer AI systems: problem, data, model, evaluation and application</title>
-<defs><linearGradient id="f" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0B1A36"/><stop offset=".5" stop-color="#17294B"/><stop offset="1" stop-color="#211B49"/></linearGradient></defs>
-<rect width="1200" height="188" rx="18" fill="url(#f)" stroke="#2A426C"/>
-<text x="42" y="34" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="3" fill="#67E8F9">ENGINEERING LOOP / FROM PROBLEM TO PRODUCT</text>
+<title id="title">AI engineering workflow from problem definition to application</title>
+<defs><linearGradient id="flow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0A1C32"/><stop offset=".5" stop-color="#15334F"/><stop offset="1" stop-color="#1C3554"/></linearGradient></defs>
+<rect width="1200" height="188" rx="18" fill="url(#flow)" stroke="#315875"/>
+<text x="42" y="34" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="3" fill="#A4EEFA">ENGINEERING LOOP / FROM PROBLEM TO PRODUCT</text>
 <g font-family="Arial,sans-serif" text-anchor="middle">
-<g transform="translate(42 58)"><rect width="190" height="82" rx="12" fill="#102B4B" stroke="#3380A8"/><text x="95" y="31" fill="#67E8F9" font-size="13" font-weight="700">01 · PROBLEM</text><text x="95" y="55" fill="#B9D2E9" font-size="12">Define the task</text></g>
-<g transform="translate(276 58)"><rect width="190" height="82" rx="12" fill="#132844" stroke="#356C91"/><text x="95" y="31" fill="#8EC5FF" font-size="13" font-weight="700">02 · DATA</text><text x="95" y="55" fill="#B9D2E9" font-size="12">Prepare &amp; explore</text></g>
-<g transform="translate(510 58)"><rect width="190" height="82" rx="12" fill="#201E49" stroke="#695DB4"/><text x="95" y="31" fill="#C4B5FD" font-size="13" font-weight="700">03 · MODEL</text><text x="95" y="55" fill="#CBC5E8" font-size="12">Train &amp; experiment</text></g>
-<g transform="translate(744 58)"><rect width="190" height="82" rx="12" fill="#102F3C" stroke="#2D8990"/><text x="95" y="31" fill="#67E8F9" font-size="13" font-weight="700">04 · EVALUATE</text><text x="95" y="55" fill="#B5DADF" font-size="12">Test &amp; explain</text></g>
-<g transform="translate(978 58)"><rect width="180" height="82" rx="12" fill="#162B4A" stroke="#4B78AE"/><text x="90" y="31" fill="#9BCBFF" font-size="13" font-weight="700">05 · ENGINEER</text><text x="90" y="55" fill="#B9D2E9" font-size="12">Ship an interface</text></g>
+<g transform="translate(42 58)"><rect width="190" height="82" rx="12" fill="#102E49" stroke="#4C91AD"/><text x="95" y="31" fill="#A4EEFA" font-size="13" font-weight="700">01 · PROBLEM</text><text x="95" y="55" fill="#C6DFEA" font-size="12">Define the task</text></g>
+<g transform="translate(276 58)"><rect width="190" height="82" rx="12" fill="#14324A" stroke="#4C819D"/><text x="95" y="31" fill="#A9D9F5" font-size="13" font-weight="700">02 · DATA</text><text x="95" y="55" fill="#C6DFEA" font-size="12">Prepare &amp; explore</text></g>
+<g transform="translate(510 58)"><rect width="190" height="82" rx="12" fill="#1B2B4A" stroke="#7287B8"/><text x="95" y="31" fill="#CBD7FF" font-size="13" font-weight="700">03 · MODEL</text><text x="95" y="55" fill="#D0D8EB" font-size="12">Train &amp; experiment</text></g>
+<g transform="translate(744 58)"><rect width="190" height="82" rx="12" fill="#123643" stroke="#4A9BA3"/><text x="95" y="31" fill="#A4EEFA" font-size="13" font-weight="700">04 · EVALUATE</text><text x="95" y="55" fill="#C3E0E3" font-size="12">Test &amp; explain</text></g>
+<g transform="translate(978 58)"><rect width="180" height="82" rx="12" fill="#18334D" stroke="#5A8EAE"/><text x="90" y="31" fill="#A9D9F5" font-size="13" font-weight="700">05 · ENGINEER</text><text x="90" y="55" fill="#C6DFEA" font-size="12">Ship an interface</text></g>
 </g>
-<g stroke="#67E8F9" stroke-width="1.8" fill="none" opacity=".75"><path d="M236 99h32m-7-6 7 6-7 6M470 99h32m-7-6 7 6-7 6M704 99h32m-7-6 7 6-7 6M938 99h32m-7-6 7 6-7 6"/></g>
+<g stroke="#A4EEFA" stroke-width="1.8" fill="none" opacity=".85"><path d="M236 99h32m-7-6 7 6-7 6M470 99h32m-7-6 7 6-7 6M704 99h32m-7-6 7 6-7 6M938 99h32m-7-6 7 6-7 6"/></g>
 </svg>
