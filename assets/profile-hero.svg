@@ -1,48 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="430" viewBox="0 0 1280 430" role="img" aria-labelledby="title desc">
-<title id="title">Sharau Jagtap — AI and Machine Learning Portfolio</title>
-<desc id="desc">Pinterest-inspired editorial portfolio banner in warm ivory, sage, dusty rose and lavender, combining botanical line art and subtle technology motifs.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="390" viewBox="0 0 1280 390" role="img" aria-labelledby="title desc">
+<title id="title">Sharau Jagtap — AI and Machine Learning Engineer</title>
+<desc id="desc">Minimal light-blue technology banner with a clean editorial layout and abstract machine-learning network graphic.</desc>
 <defs>
-  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FBF8F2"/><stop offset=".56" stop-color="#F5F1EA"/><stop offset="1" stop-color="#EAEFE8"/></linearGradient>
-  <linearGradient id="sage" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9EAF9A"/><stop offset="1" stop-color="#607968"/></linearGradient>
-  <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".55" fill="#7F897D" opacity=".13"/></pattern>
-  <pattern id="tinygrid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#9DAE9C" stroke-opacity=".13"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4FAFF"/><stop offset=".58" stop-color="#E6F2FF"/><stop offset="1" stop-color="#D6E9FF"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5D9FE8"/><stop offset="1" stop-color="#2866B2"/></linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#83B5E8" stroke-opacity=".17"/></pattern>
 </defs>
-<rect width="1280" height="430" rx="28" fill="url(#paper)"/><rect width="1280" height="430" rx="28" fill="url(#grain)"/>
-<rect x="760" y="0" width="520" height="430" rx="28" fill="url(#tinygrid)" opacity=".7"/>
-<path d="M0 355 C260 315 390 396 650 353 S1030 306 1280 360" fill="none" stroke="#D8C8BC" stroke-width="1.4"/>
-<path d="M0 378 C260 337 420 416 680 376 S1040 330 1280 382" fill="none" stroke="#C9D5C8" stroke-width="1.2"/>
-<g transform="translate(74 62)">
- <rect width="230" height="32" rx="16" fill="#E5EBE1" stroke="#C8D5C7"/><circle cx="17" cy="16" r="4" fill="#78927D"/>
- <text x="31" y="21" fill="#617766" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">AI · ML · DATA SCIENCE</text>
- <text x="0" y="142" fill="#28342D" font-family="Georgia,serif" font-size="72" font-weight="700" letter-spacing="-2">Sharau Jagtap</text>
- <text x="4" y="190" fill="#607765" font-family="Arial,sans-serif" font-size="25" font-weight="600">Aspiring AI / ML Engineer</text>
- <text x="4" y="228" fill="#737B70" font-family="Arial,sans-serif" font-size="17">Thoughtful models. Useful products. Human-centred technology.</text>
- <path d="M4 262h405" stroke="#D5BFB3" stroke-width="1.4"/>
- <text x="4" y="292" fill="#7C887A" font-family="Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="2">PREDICTIVE AI / GRAPH ML / GENAI / AUTOMATION</text>
- <g transform="translate(4 324)">
-  <rect width="118" height="30" rx="15" fill="#F1E4DF"/><text x="59" y="20" text-anchor="middle" fill="#946C67" font-family="Arial,sans-serif" font-size="11" font-weight="700">CURIOUS BUILDER</text>
-  <rect x="128" width="117" height="30" rx="15" fill="#E6EBDD"/><text x="186" y="20" text-anchor="middle" fill="#617965" font-family="Arial,sans-serif" font-size="11" font-weight="700">MCA · DATA SCIENCE</text>
+<rect width="1280" height="390" rx="26" fill="url(#bg)"/>
+<rect width="1280" height="390" rx="26" fill="url(#grid)"/>
+<circle cx="1080" cy="175" r="190" fill="#B9D9FA" opacity=".25"/>
+<circle cx="1080" cy="175" r="135" fill="none" stroke="#77AEE6" stroke-opacity=".38" stroke-width="1.5"/>
+<circle cx="1080" cy="175" r="92" fill="none" stroke="#77AEE6" stroke-opacity=".45" stroke-dasharray="4 9"/>
+<g stroke="#5B97D5" stroke-width="2" fill="none" opacity=".78">
+ <path d="M900 100L1000 150L1090 80L1190 145L1110 255L980 280L900 100Z"/>
+ <path d="M1000 150L980 280M1090 80L1110 255M1190 145L1110 255"/>
+ <path d="M900 100L1090 80M1000 150L1190 145"/>
+</g>
+<g fill="#FFFFFF" stroke="#4D8FD1" stroke-width="3">
+ <circle cx="900" cy="100" r="9"/><circle cx="1000" cy="150" r="11"/><circle cx="1090" cy="80" r="9"/>
+ <circle cx="1190" cy="145" r="11"/><circle cx="1110" cy="255" r="10"/><circle cx="980" cy="280" r="8"/>
+</g>
+<g transform="translate(74 58)" font-family="Arial,sans-serif">
+ <rect width="220" height="30" rx="15" fill="#D8EAFC"/><circle cx="16" cy="15" r="4" fill="#347CC2"/>
+ <text x="29" y="19" fill="#346DAB" font-size="11" font-weight="700" letter-spacing="2">AI · MACHINE LEARNING · DATA</text>
+ <text x="0" y="130" fill="#183A5C" font-family="Georgia,serif" font-size="70" font-weight="700" letter-spacing="-2">Sharau Jagtap</text>
+ <text x="3" y="178" fill="#2866A6" font-size="25" font-weight="700">AI / ML Engineer · Data Science</text>
+ <text x="3" y="214" fill="#526F8B" font-size="17">Building intelligent systems from data, models and ideas.</text>
+ <path d="M3 246h570" stroke="#A9CBEF" stroke-width="1.5"/>
+ <text x="3" y="278" fill="#477BAE" font-size="12" font-weight="700" letter-spacing="2">PREDICTIVE AI  /  GRAPH ML  /  GENAI  /  AUTOMATION</text>
+ <g transform="translate(3 302)" font-size="11" font-weight="700">
+  <rect width="125" height="29" rx="14" fill="#D7EAFE"/><text x="62" y="19" fill="#326FAE" text-anchor="middle">MCA · DATA SCIENCE</text>
+  <rect x="137" width="115" height="29" rx="14" fill="#E4F0FC"/><text x="194" y="19" fill="#326FAE" text-anchor="middle">PYTHON · ML</text>
+  <rect x="261" width="124" height="29" rx="14" fill="#D7EAFE"/><text x="323" y="19" fill="#326FAE" text-anchor="middle">APPLIED GENAI</text>
  </g>
 </g>
-<g fill="none" stroke="#7F987F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".88">
- <path d="M1015 390 C1000 315 1032 247 1077 189 C1111 145 1154 116 1209 84"/>
- <path d="M1043 306 C985 302 952 271 936 224 C982 226 1022 253 1043 306Z" fill="#DDE7D8" fill-opacity=".75"/>
- <path d="M1060 272 C1111 260 1141 218 1148 174 C1099 185 1069 221 1060 272Z" fill="#EEDDD7" fill-opacity=".72"/>
- <path d="M1082 190 C1050 150 1051 111 1075 72 C1110 111 1109 152 1082 190Z" fill="#E1E8D9" fill-opacity=".8"/>
- <path d="M1020 354 C968 373 923 357 895 319 C945 300 991 315 1020 354Z" fill="#EEDDD7" fill-opacity=".6"/>
- <path d="M1156 143 C1194 126 1217 95 1223 57 C1180 68 1157 99 1156 143Z" fill="#DDE7D8" fill-opacity=".75"/>
- <path d="M1093 235 C1140 239 1175 218 1198 179 C1151 166 1112 186 1093 235Z" fill="#E8E1EF" fill-opacity=".7"/>
-</g>
-<g transform="translate(1154 315)" fill="#D9B6B0" stroke="#B98782" stroke-width="1.4" opacity=".95">
- <ellipse cx="0" cy="-20" rx="11" ry="22"/><ellipse cx="19" cy="-6" rx="11" ry="22" transform="rotate(55 19 -6)"/>
- <ellipse cx="12" cy="17" rx="11" ry="22" transform="rotate(125 12 17)"/><ellipse cx="-13" cy="17" rx="11" ry="22" transform="rotate(235 -13 17)"/>
- <ellipse cx="-20" cy="-6" rx="11" ry="22" transform="rotate(305 -20 -6)"/><circle r="8" fill="#D6B77F" stroke="#AA8B5D"/>
-</g>
-<g fill="none" stroke="#8FA591" stroke-width="1.4" opacity=".85">
- <path d="M840 64h64l23 23h47"/><circle cx="840" cy="64" r="4" fill="#8FA591"/>
- <path d="M807 340h65l20-20h48"/><circle cx="940" cy="320" r="4" fill="#8FA591"/>
- <path d="M1110 40h42l18 18h54"/><circle cx="1224" cy="58" r="4" fill="#8FA591"/>
- <circle cx="900" cy="140" r="3" fill="#C28D88"/><circle cx="950" cy="140" r="3" fill="#C28D88"/><path d="M900 140h50"/>
-</g>
-<g fill="#C18F88" opacity=".65"><circle cx="860" cy="205" r="3"/><circle cx="880" cy="225" r="2.5"/><circle cx="845" cy="244" r="2"/><circle cx="920" cy="180" r="2.5"/></g>
+<path d="M0 350C240 325 400 380 650 350S1040 325 1280 355" fill="none" stroke="#8DBAE8" stroke-opacity=".5" stroke-width="1.5"/>
 </svg>
