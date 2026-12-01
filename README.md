@@ -1,213 +1,162 @@
 <div align="center">
 
-<img src="assets/profile-hero.svg" width="100%" alt="Sharau Jagtap — Aspiring AI and ML Engineer">
+<img src="assets/profile-hero.svg" width="100%" alt="Sharau Jagtap — AI and Machine Learning Engineer">
 
 <table>
 <tr>
 <td width="58%" valign="middle">
 
-<h1>Hi, I'm Sharau.</h1>
+# Hi, I'm Sharau Jagtap
 
-<p><strong>Aspiring AI / ML Engineer</strong><br>
-MCA Data Science · Python · Machine Learning · Generative AI</p>
+**AI / ML Engineer · MCA Data Science**
 
-<p>Building practical AI applications with curiosity, creativity, and thoughtful engineering.</p>
+I build data-driven applications across machine learning, graph intelligence, Generative AI and intelligent automation — from experimentation and model evaluation to APIs and interactive interfaces.
+
+<p>
+<a href="https://www.linkedin.com/in/sharau-jagtap-2b1080248"><img src="https://img.shields.io/badge/LinkedIn-Connect-2866B2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/sharau09/sharau-portfolio"><img src="https://img.shields.io/badge/Portfolio-Explore-397DBB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+</p>
 
 </td>
 <td width="42%" align="center" valign="middle">
-  <img src="assets/sharau-profile-photo.jpg" width="240" alt="Sharau Jagtap working at her desk">
+<img src="assets/sharau-profile-photo.jpg" width="230" alt="Sharau Jagtap">
 </td>
 </tr>
 </table>
-
-<p>
-  <a href="https://www.linkedin.com/in/sharau-jagtap-2b1080248"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-AF7771?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/sharau09"><img src="https://img.shields.io/badge/GitHub-sharau09-526B5B?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://github.com/sharau09/sharau-portfolio"><img src="https://img.shields.io/badge/Portfolio-Explore-8C7AA5?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio source"></a>
-</p>
-
-**MCA Data Science student · Aspiring AI / ML Engineer · Curious builder**
-
-*I like turning complex ideas and data into useful, thoughtfully designed AI applications.*
 
 </div>
 
 ---
 
-## ୨୧ A little about me
+## About
 
-Hello! I'm **Sharau**, a data science student interested in building intelligent systems that connect machine learning with real-world applications.
+I'm an MCA Data Science student at **Vishwakarma University, Pune**, with a BCA in Computer Science from **MIT World Peace University**.
 
-My work explores predictive modelling, graph machine learning, computer vision, GenAI, analytics, and automation. I enjoy the full process: understanding a problem, preparing data, experimenting with models, building interfaces, and documenting what I learn.
+My focus is applied AI engineering: translating a problem into a data pipeline, selecting and evaluating models, and delivering a usable application. I enjoy working across the ML lifecycle and learning how to make prototypes more reliable, explainable and maintainable.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- **Focus areas:** Machine Learning, Graph ML, Generative AI, RAG and predictive analytics
+- **Application development:** Python, FastAPI, Streamlit and React
+- **Engineering interests:** model evaluation, API design, workflow automation and responsible AI
+- **Currently improving:** deployment practices, testing, system design and production-oriented AI workflows
 
-**Currently**
+## Featured projects
 
-- 🎓 MCA — Computer Science, Vishwakarma University
-- 🎓 BCA — Computer Science, MIT World Peace University
-- 💼 Completed a six-month virtual ML internship at Cognifyz Technologies
-- 🌱 Exploring production-oriented AI engineering, RAG, and automation
-
-</td>
-<td width="50%" valign="top">
-
-**What I enjoy building**
-
-- Predictive and classification systems
-- AI-powered applications and APIs
-- Graph-based intelligence
-- Data products and interactive dashboards
-- Automation workflows
-
-</td>
-</tr>
-</table>
-
-## ✿ Selected work
-
-<img src="assets/selected-work.svg" width="100%" alt="Selected work section divider">
+<img src="assets/selected-work.svg" width="100%" alt="Selected AI projects">
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ [AEGIS AI](https://github.com/sharau09/AEGIS-AI)
+### [AEGIS AI](https://github.com/sharau09/AEGIS-AI)
 
-**Predictive machine maintenance**
+**Predictive maintenance & machine failure risk**
 
-An educational predictive-maintenance pipeline using sensor data, Random Forest, risk bands, FastAPI, and Streamlit.
+An educational predictive-maintenance application using synthetic industrial sensor readings, a class-balanced Random Forest model, risk estimates, FastAPI inference and a Streamlit interface.
 
-`Python` `Scikit-learn` `FastAPI` `Streamlit`
-
-</td>
-<td width="50%" valign="top">
-
-### 🕸️ [GraphShieldAI](https://github.com/sharau09/GraphShieldAI)
-
-**Graph-based fraud intelligence**
-
-Explores transaction graphs, fraud-ring patterns, graph metrics, ML/GNN workflows, and explainable predictions.
-
-`NetworkX` `PyTorch Geometric` `XGBoost` `SHAP`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⚙️ [NEXUS AI](https://github.com/sharau09/NEXUS-AI)
-
-**Autonomous AI operations**
-
-An early AIOps project exploring anomaly detection, incident analysis, log intelligence, RAG retrieval, and an AI incident copilot. The repository still needs its runnable application consolidated at the root.
-
-`Python` `RAG` `Ollama` `FastAPI`
+**Stack:** `Python` · `Scikit-learn` · `FastAPI` · `Streamlit`
 
 </td>
 <td width="50%" valign="top">
 
-### 🛣️ [AI Pothole Detection](https://github.com/sharau09/AI-Pothole-Detection-System)
+### [GraphShieldAI](https://github.com/sharau09/GraphShieldAI)
 
-**Computer vision for road inspection**
+**Graph-based transaction fraud research**
 
-A YOLO-based road-image detection prototype with a Flask interface; severity and location reporting need further validation.
+Explores transaction-network construction, graph features, tabular fraud models, GCN / GraphSAGE experiments, fraud-ring analysis and model explainability using PaySim.
 
-`YOLO` `PyTorch` `OpenCV` `Flask`
+**Stack:** `Python` · `NetworkX` · `PyTorch Geometric` · `XGBoost`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🧩 [AI Enterprise Intelligence](https://github.com/sharau09/AI_Enterprise_Intelligence_Platform)
+### [NEXUS AI](https://github.com/sharau09/NEXUS-AI)
 
-**Business analytics & decision support**
+**AIOps incident intelligence**
 
-A business intelligence project for KPI monitoring, sales trends, forecasting, and AI-assisted insights.
+A sample-telemetry prototype combining anomaly detection, incident-risk scoring, log analysis, FastAPI endpoints, a Streamlit dashboard and evidence retrieval with optional local Ollama investigation.
 
-`Python` `Streamlit` `Plotly` `Gemini AI`
+**Stack:** `Python` · `Scikit-learn` · `FastAPI` · `Ollama`
 
 </td>
 <td width="50%" valign="top">
 
-### 🌍 [WORLD-MODEL LAB](https://github.com/sharau09/world-model-lab)
+### [AI Enterprise Intelligence Platform](https://github.com/sharau09/AI_Enterprise_Intelligence_Platform)
 
-**Learning dynamics in simulated worlds**
+**Analytics & decision support**
 
-A research-oriented project exploring temporal system behaviour, future-state prediction, and what-if interventions.
+An analytics project focused on business metrics, data exploration, forecasting and AI-assisted insights through an interactive application.
 
-`Python` `Simulation` `Time Series` `ML Research`
+**Stack:** `Python` · `SQL` · `Streamlit` · `Plotly`
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><strong>More projects & explorations</strong></summary>
+<summary><strong>More projects and experiments</strong></summary>
 
-- [E-Commerce Sales Intelligence Platform](https://github.com/sharau09/E-Commerce-Sales-Intelligence-Platform) — SQL analytics, sales trends, and product forecasting.
-- [Garbage Classification CNN](https://github.com/sharau09/Garbage_-Classification_CNN) — image classification with CNN and transfer learning.
-- [Operational Performance Analytics](https://github.com/sharau09/Operational-Performance-Analytics-Dashboard) — Power BI, SQL, Power Query, and DAX.
-- [Smart Medical Triage System](https://github.com/sharau09/Smart-Medical-Triage-System) — an ML-based risk-prioritization prototype (not a diagnostic system).
-- [Personal Portfolio](https://github.com/sharau09/sharau-portfolio) — React + Vite portfolio website.
+- [AI Pothole Detection System](https://github.com/sharau09/AI-Pothole-Detection-System) — computer-vision road inspection prototype.
+- [WORLD-MODEL LAB](https://github.com/sharau09/world-model-lab) — experiments in temporal dynamics and future-state prediction.
+- [E-Commerce Sales Intelligence](https://github.com/sharau09/E-Commerce-Sales-Intelligence-Platform) — SQL analytics and sales forecasting.
+- [Garbage Classification CNN](https://github.com/sharau09/Garbage_-Classification_CNN) — image classification using CNNs.
+- [Operational Performance Analytics](https://github.com/sharau09/Operational-Performance-Analytics-Dashboard) — Power BI, SQL, Power Query and DAX.
+- [Smart Medical Triage System](https://github.com/sharau09/Smart-Medical-Triage-System) — an ML risk-prioritization prototype, not a diagnostic tool.
+- [Portfolio Website](https://github.com/sharau09/sharau-portfolio) — React and Vite.
 
 </details>
 
-## ☁︎ Technical toolkit
+## Technical toolkit
 
-<img src="assets/toolkit.svg" width="100%" alt="Technical toolkit map">
+<img src="assets/toolkit.svg" width="100%" alt="Technical toolkit">
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-526B5B?style=flat-square&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/SQL-7C8F79?style=flat-square&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/Pandas-AF7771?style=flat-square&logo=pandas&logoColor=white">
-  <img src="https://img.shields.io/badge/NumPy-8C7AA5?style=flat-square&logo=numpy&logoColor=white">
-  <img src="https://img.shields.io/badge/Scikit--learn-AD805F?style=flat-square&logo=scikitlearn&logoColor=white">
-  <img src="https://img.shields.io/badge/PyTorch-AD6B59?style=flat-square&logo=pytorch&logoColor=white">
-  <img src="https://img.shields.io/badge/FastAPI-5C8580?style=flat-square&logo=fastapi&logoColor=white">
-  <img src="https://img.shields.io/badge/Streamlit-B66E70?style=flat-square&logo=streamlit&logoColor=white">
-  <img src="https://img.shields.io/badge/React-526B5B?style=flat-square&logo=react&logoColor=white">
-  <img src="https://img.shields.io/badge/Docker-6E84A0?style=flat-square&logo=docker&logoColor=white">
-  <img src="https://img.shields.io/badge/LangChain-6A8071?style=flat-square&logo=chainlink&logoColor=white">
-  <img src="https://img.shields.io/badge/n8n-AF7771?style=flat-square&logo=n8n&logoColor=white">
-  <img src="https://img.shields.io/badge/AWS-AD805F?style=flat-square&logo=amazonaws&logoColor=white">
+<img src="https://img.shields.io/badge/Python-2866B2?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/SQL-397DBB?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
+<img src="https://img.shields.io/badge/Pandas-477FB8?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
+<img src="https://img.shields.io/badge/NumPy-397DBB?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
+<img src="https://img.shields.io/badge/Scikit--learn-2866B2?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
+<img src="https://img.shields.io/badge/PyTorch-397DBB?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+<img src="https://img.shields.io/badge/FastAPI-477FB8?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/Streamlit-2866B2?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+<img src="https://img.shields.io/badge/LangChain-397DBB?style=flat-square&logo=chainlink&logoColor=white" alt="LangChain">
+<img src="https://img.shields.io/badge/Docker-477FB8?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/React-2866B2?style=flat-square&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/Git-397DBB?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
-*Tools shown reflect technologies used across projects and learning work; depth varies by technology.*
+*The toolkit reflects technologies used across projects and ongoing learning; experience varies by tool.*
 
-## ✧ How I like to build
-
-<img src="assets/building-rhythm.svg" width="100%" alt="Understand, experiment, engineer and improve">
-
-## ☼ Experience
+## Experience
 
 **Machine Learning Intern — Cognifyz Technologies**  
 *Virtual · September 2025 – March 2026*
 
-Worked on applied ML tasks:
+Worked on applied machine-learning tasks involving:
 - Restaurant rating prediction using regression.
-- Content-based restaurant recommendations using cuisine and price information.
+- Content-based restaurant recommendation.
 - Cuisine classification.
 
-## ♡ Beyond the code
+## Education
 
-I value thoughtful design, clear documentation, continuous learning, and building projects that are understandable—not just technically impressive.
+- **MCA — Data Science**, Vishwakarma University, Pune
+- **BCA — Computer Science**, MIT World Peace University, Pune
+
+## How I approach engineering
+
+<img src="assets/building-rhythm.svg" width="100%" alt="Understand, experiment, engineer and evaluate">
 
 ## Let's connect
 
-I'm open to connecting with people working in **AI/ML engineering, data science, GenAI, and intelligent automation**.
+I'm interested in opportunities and conversations around **AI/ML engineering, applied machine learning, Generative AI and data science**.
 
-- [LinkedIn](https://www.linkedin.com/in/sharau-jagtap-2b1080248)
-- [GitHub projects](https://github.com/sharau09?tab=repositories)
-- [Portfolio source code](https://github.com/sharau09/sharau-portfolio)
+- LinkedIn: [linkedin.com/in/sharau-jagtap-2b1080248](https://www.linkedin.com/in/sharau-jagtap-2b1080248)
+- GitHub: [github.com/sharau09](https://github.com/sharau09)
+- Portfolio: [sharau-portfolio](https://github.com/sharau09/sharau-portfolio)
 
 <div align="center">
 
-<img src="assets/profile-hero.svg" width="100%" alt="Thank you for visiting">
-
-*Thanks for stopping by — let's build something meaningful.*
+*Thanks for visiting. I'm always learning, building and improving.*
 
 </div>
