@@ -33,12 +33,6 @@ I work across predictive machine learning, graph intelligence, Generative AI, an
 
 <img src="assets/sharau-profile-photo.webp" width="210" alt="Sharau Jagtap">
 
-**CURRENT FOCUS**
-
-`Applied ML`  
-`Graph Learning`  
-`RAG Systems`  
-`AI Applications`
 
 </td>
 </tr>
