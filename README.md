@@ -223,6 +223,8 @@ I aim to make each project understandable and reproducible: document assumptions
 
 <img width="96%" src="https://github-readme-streak-stats.herokuapp.com?user=sharau09&theme=tokyonight&hide_border=true&background=0B1228&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9" alt="GitHub contribution streak">
 
+<img width="100%" src="https://ghchart.rshah.org/67E8F9/sharau09" alt="Contribution activity graph">
+
 </div>
 
 ---
