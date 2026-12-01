@@ -1,38 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="390" viewBox="0 0 1280 390" role="img" aria-labelledby="title desc">
-<title id="title">Sharau Jagtap — AI and Machine Learning Engineer</title>
-<desc id="desc">Minimal light-blue technology banner with a clean editorial layout and abstract machine-learning network graphic.</desc>
+<title id="title">Sharau Jagtap | AI Systems Lab</title>
+<desc id="desc">Midnight navy and electric cyan neural network header for an AI and machine learning engineer profile.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4FAFF"/><stop offset=".58" stop-color="#E6F2FF"/><stop offset="1" stop-color="#D6E9FF"/></linearGradient>
-  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5D9FE8"/><stop offset="1" stop-color="#2866B2"/></linearGradient>
-  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#83B5E8" stroke-opacity=".17"/></pattern>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070B1D"/><stop offset=".52" stop-color="#101A3D"/><stop offset="1" stop-color="#172B58"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#0EA5E9" stop-opacity=".42"/><stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#4F7CB8" stroke-opacity=".18"/></pattern>
+ <filter id="soft"><feGaussianBlur stdDeviation="13"/></filter>
 </defs>
-<rect width="1280" height="390" rx="26" fill="url(#bg)"/>
-<rect width="1280" height="390" rx="26" fill="url(#grid)"/>
-<circle cx="1080" cy="175" r="190" fill="#B9D9FA" opacity=".25"/>
-<circle cx="1080" cy="175" r="135" fill="none" stroke="#77AEE6" stroke-opacity=".38" stroke-width="1.5"/>
-<circle cx="1080" cy="175" r="92" fill="none" stroke="#77AEE6" stroke-opacity=".45" stroke-dasharray="4 9"/>
-<g stroke="#5B97D5" stroke-width="2" fill="none" opacity=".78">
- <path d="M900 100L1000 150L1090 80L1190 145L1110 255L980 280L900 100Z"/>
- <path d="M1000 150L980 280M1090 80L1110 255M1190 145L1110 255"/>
- <path d="M900 100L1090 80M1000 150L1190 145"/>
+<rect width="1280" height="390" rx="22" fill="url(#bg)"/><rect width="1280" height="390" rx="22" fill="url(#grid)"/>
+<circle cx="1020" cy="185" r="220" fill="url(#glow)" filter="url(#soft)"/>
+<g fill="none" stroke="#42C7F5" stroke-opacity=".48" stroke-width="1.6">
+ <path d="M840 78L972 132L1090 62L1190 144L1138 285L1000 315L872 246L840 78Z"/>
+ <path d="M840 78L1000 315M972 132L1138 285M1090 62L1000 315M972 132L1190 144M872 246L1138 285"/>
+ <path d="M840 78L1090 62M872 246L1000 315"/>
+ <circle cx="1010" cy="188" r="108" stroke-dasharray="3 9" stroke-opacity=".44"/>
+ <circle cx="1010" cy="188" r="150" stroke-opacity=".24"/>
 </g>
-<g fill="#FFFFFF" stroke="#4D8FD1" stroke-width="3">
- <circle cx="900" cy="100" r="9"/><circle cx="1000" cy="150" r="11"/><circle cx="1090" cy="80" r="9"/>
- <circle cx="1190" cy="145" r="11"/><circle cx="1110" cy="255" r="10"/><circle cx="980" cy="280" r="8"/>
+<g fill="#0B132A" stroke="#67E8F9" stroke-width="2.5">
+ <circle cx="840" cy="78" r="8"/><circle cx="972" cy="132" r="10"/><circle cx="1090" cy="62" r="8"/>
+ <circle cx="1190" cy="144" r="10"/><circle cx="1138" cy="285" r="9"/><circle cx="1000" cy="315" r="8"/><circle cx="872" cy="246" r="9"/>
 </g>
-<g transform="translate(74 58)" font-family="Arial,sans-serif">
- <rect width="220" height="30" rx="15" fill="#D8EAFC"/><circle cx="16" cy="15" r="4" fill="#347CC2"/>
- <text x="29" y="19" fill="#346DAB" font-size="11" font-weight="700" letter-spacing="2">AI · MACHINE LEARNING · DATA</text>
- <text x="0" y="130" fill="#183A5C" font-family="Georgia,serif" font-size="70" font-weight="700" letter-spacing="-2">Sharau Jagtap</text>
- <text x="3" y="178" fill="#2866A6" font-size="25" font-weight="700">AI / ML Engineer · Data Science</text>
- <text x="3" y="214" fill="#526F8B" font-size="17">Building intelligent systems from data, models and ideas.</text>
- <path d="M3 246h570" stroke="#A9CBEF" stroke-width="1.5"/>
- <text x="3" y="278" fill="#477BAE" font-size="12" font-weight="700" letter-spacing="2">PREDICTIVE AI  /  GRAPH ML  /  GENAI  /  AUTOMATION</text>
- <g transform="translate(3 302)" font-size="11" font-weight="700">
-  <rect width="125" height="29" rx="14" fill="#D7EAFE"/><text x="62" y="19" fill="#326FAE" text-anchor="middle">MCA · DATA SCIENCE</text>
-  <rect x="137" width="115" height="29" rx="14" fill="#E4F0FC"/><text x="194" y="19" fill="#326FAE" text-anchor="middle">PYTHON · ML</text>
-  <rect x="261" width="124" height="29" rx="14" fill="#D7EAFE"/><text x="323" y="19" fill="#326FAE" text-anchor="middle">APPLIED GENAI</text>
+<g font-family="Arial,sans-serif">
+ <rect x="72" y="52" width="228" height="30" rx="15" fill="#10294A" stroke="#1D789C"/>
+ <circle cx="88" cy="67" r="4" fill="#22D3EE"/><text x="102" y="71" fill="#9BE8FA" font-size="11" font-weight="700" letter-spacing="2">SHARAU / AI SYSTEMS LAB</text>
+ <text x="72" y="166" fill="#F3F8FF" font-family="Georgia,serif" font-size="70" font-weight="700" letter-spacing="-2">Sharau Jagtap</text>
+ <text x="76" y="211" fill="#67E8F9" font-size="23" font-weight="700" letter-spacing=".5">AI / ML ENGINEER · DATA SCIENCE</text>
+ <text x="76" y="248" fill="#C4D6EF" font-size="16">From data and models to intelligent, usable systems.</text>
+ <path d="M76 272H658" stroke="#36577E" stroke-width="1.4"/>
+ <text x="76" y="301" fill="#8EABC9" font-size="12" font-weight="700" letter-spacing="2">PREDICTIVE AI  /  GRAPH ML  /  GENAI  /  AIOPS</text>
+ <g font-size="10" font-weight="700">
+  <rect x="76" y="322" width="116" height="26" rx="13" fill="#10294A" stroke="#27769A"/><text x="134" y="339" fill="#8CE8F7" text-anchor="middle">PYTHON · ML</text>
+  <rect x="202" y="322" width="136" height="26" rx="13" fill="#211D4B" stroke="#7460C7"/><text x="270" y="339" fill="#C7B8FF" text-anchor="middle">GENERATIVE AI</text>
+  <rect x="348" y="322" width="143" height="26" rx="13" fill="#102F3D" stroke="#2A8993"/><text x="419" y="339" fill="#9BEAF0" text-anchor="middle">SYSTEMS THINKING</text>
  </g>
 </g>
-<path d="M0 350C240 325 400 380 650 350S1040 325 1280 355" fill="none" stroke="#8DBAE8" stroke-opacity=".5" stroke-width="1.5"/>
+<g fill="#A6C5E8" opacity=".55"><circle cx="770" cy="45" r="2"/><circle cx="1220" cy="330" r="2"/><circle cx="770" cy="330" r="1.6"/><circle cx="1160" cy="48" r="1.5"/></g>
 </svg>
