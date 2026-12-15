@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Sharau Jagtap — AI and Data Science</title>
+<desc id="desc">Minimal navy and teal abstract data visualization banner.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101C32"/><stop offset="1" stop-color="#173D4A"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#55D6C2" stop-opacity=".15"/><stop offset="1" stop-color="#8CE7D7" stop-opacity=".9"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#A9D8D4" stroke-opacity=".08" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="320" rx="22" fill="url(#bg)"/><rect width="1200" height="320" rx="22" fill="url(#grid)"/>
+<circle cx="1000" cy="140" r="170" fill="#55D6C2" opacity=".045"/><circle cx="1000" cy="140" r="118" fill="none" stroke="#7BE0D1" stroke-opacity=".18"/>
+<g fill="none" stroke="url(#line)" stroke-width="2">
+<path d="M770 225L850 174L920 195L1000 105L1080 130L1150 55"/>
+<path d="M770 260L850 225L920 235L1000 180L1080 195L1150 145" opacity=".55"/>
+</g>
+<g fill="#80E2D3"><circle cx="770" cy="225" r="5"/><circle cx="850" cy="174" r="5"/><circle cx="920" cy="195" r="5"/><circle cx="1000" cy="105" r="5"/><circle cx="1080" cy="130" r="5"/><circle cx="1150" cy="55" r="5"/></g>
+<g font-family="Arial,Helvetica,sans-serif" fill="#F3F8FA">
+<text x="78" y="112" font-size="19" letter-spacing="4" fill="#8CE7D7">AI  /  DATA SCIENCE</text>
+<text x="75" y="177" font-size="54" font-weight="700">Sharau Jagtap</text>
+<text x="79" y="218" font-size="22" fill="#C5D7DF">MCA Student · Artificial Intelligence · Data Science</text>
+<text x="80" y="270" font-size="14" letter-spacing="2" fill="#8CE7D7">LEARN  ·  EXPERIMENT  ·  BUILD</text>
+</g>
+</svg>
